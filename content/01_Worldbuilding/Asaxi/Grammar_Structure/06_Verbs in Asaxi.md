@@ -76,3 +76,14 @@ Asaxi is strictly predicate-final. The verbalized word acts as a single, indivis
 > to john shěso shěsonů. `SUBJ` `John` `book` `book-PERF-ACT` "John reads the book." (Literally: John performs-book the book).
 
 > to john shěso shěsoxů. `SUBJ` `John` `book` `book-INTER-ACT` "John does the book to (someone)." (Context: Gives/Throws).
+
+---
+
+## 5. Coda Variation & Politeness Endings
+
+Verb endings may optionally close with one of the four legal verbal coda consonants (**`ŕ, n, l, m`**) and encode speaker politeness directly on the predicate (see [[66_Verbal Politeness & Coda Variation]]):
+
+- **Coda allomorphy (`-ů` verbs):** Verbs ending in **`-ů`** may shift to **`-ùŕ`**, **`-ùn`**, **`-ùl`**, or **`-ùm`** (monophthongizing `ů → ù` before the sonorant coda, e.g., `shěsonů` → `shěsonùŕ, shěsonùn, shěsonùl, shěsonùm`) while preserving durative aspect.
+- **Polite (`-ùmnida`):** Built on the `-ùm` stem (`[[Z_-mnida (particle)|-mnida]]`): `shěsonů` → **shěsonùmnida**.
+- **Highest politeness (`sáŕùl[verb]ùmnida`):** Circumfixes **[[sáŕùl- (particle)|sáŕùl-]]** onto the polite verb: **sáŕùlshěsonùmnida**.
+- **Other verb endings:** Pure-vowel roots append `{ŕ, n, l, m}` and `-mnida` directly (`ijo` → `ijomnida`), falling diphthongs monophthongize before the coda (`jå` → `jámnida`), glottal-final roots elide `'` (`tomo'` → `tomomnida`), and syllabic-nasal roots resolve with `-ù-` (`memm` → `memùmnida`).

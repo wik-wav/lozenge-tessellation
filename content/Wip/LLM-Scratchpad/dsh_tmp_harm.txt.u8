@@ -1,0 +1,259 @@
+=== STRUCTURE: bars containing each section's opening gesture ===
+melody notes per bar:
+  1:6 2:6 3:6 4:5 5:6 6:6 7:6 8:1 9:4 10:3 11:5 12:2 13:6 14:6 15:7 16:1 19:6 20:6 21:6 22:5 23:6 24:6 25:7 26:1 27:4 28:3 29:5 30:2 31:6 32:6 33:7 34:1 37:7 38:6 39:6 40:6 41:6 42:6 43:7 44:1 45:4 46:3 47:5 48:2 49:6 50:6 51:7 52:1
+
+melody bars 1-12 == bars 19-30 ? compare below
+  bars 1-6  : [63, 63, 68, 67, 68, 70, 70, 72, 70, 67, 63, 63, 72, 72, 71, 72, 75, 73, 70, 68, 68, 72, 70, 63, 63, 68, 67, 68, 70, 70, 72, 70, 67, 63, 72]
+  bars 7-12 : [72, 73, 65, 70, 68, 67, 68, 75, 70, 70, 70, 72, 68, 63, 75, 70, 70, 70, 68, 70, 72]
+  bars 13-18: [63, 63, 68, 67, 68, 70, 70, 72, 70, 67, 63, 72, 72, 72, 73, 65, 70, 68, 67, 68]
+  bars 19-24: [63, 63, 68, 67, 68, 70, 70, 72, 70, 67, 63, 63, 72, 72, 71, 72, 75, 73, 70, 68, 68, 72, 70, 63, 63, 68, 67, 68, 70, 70, 72, 70, 67, 63, 72]
+  bars 25-30: [72, 72, 73, 65, 70, 68, 67, 68, 75, 70, 70, 70, 72, 68, 63, 75, 70, 70, 70, 68, 70, 72]
+  bars 31-36: [63, 63, 68, 67, 68, 70, 70, 72, 70, 67, 63, 72, 72, 72, 73, 65, 70, 68, 67, 68]
+  bars 37-44: [63, 63, 68, 67, 68, 70, 70, 70, 72, 70, 67, 63, 63, 72, 72, 71, 72, 75, 73, 70, 68, 68, 68, 72, 70, 63, 63, 68, 67, 68, 70, 70, 72, 70, 67, 63, 72, 72, 72, 73, 65, 70, 68, 67, 68]
+  bars 45-52: [75, 70, 70, 70, 72, 68, 63, 75, 70, 70, 70, 68, 70, 72, 63, 63, 68, 67, 68, 70, 70, 72, 70, 67, 63, 72, 72, 72, 73, 65, 70, 68, 67, 68]
+
+=== HARMONY: piano sonority per half-bar (every 1920 ticks) ===
+half-bar chord changes (bar, beat, pitches):
+  m 1 b1.50  bass G#3 pcs[G#3 C4 D#4]
+  m 2 b1.50  bass G3 pcs[G3 C4 D#4]
+  m 3 b1.50  bass G#3 pcs[G#3 C4 D#4]
+  m 4 b1.50  bass G#3 pcs[G#3 A#3 D#4]
+  m 5 b1.50  bass G#3 pcs[G#3 A#3 D#4]
+  m 6 b1.50  bass G#3 pcs[G#3 C4 D#4]
+  m 7 b1.50  bass G3 pcs[G3 C4 D#4]
+  m 8 b1.50  bass G#3 pcs[G#3 C4 D#4]
+  m 9 b1.50  bass C#3 pcs[C#3 G#3 D#4]
+  m10 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m11 b1.50  bass D#3 pcs[D#3 A#3 C4 G#4]
+  m12 b1.50  bass C#3 pcs[C#3 G#3 G4]
+  m13 b1.50  bass A#2 pcs[A#2 G#3 C#4]
+  m14 b1.50  bass C3 pcs[C3 G3 D#4]
+  m15 b1.50  bass D#3 pcs[D#3 C4 G#4]
+  m15 b2.50  bass F3 pcs[F3 C#4 G#4]
+  m15 b3.50  bass D#3 pcs[D#3 C4 G#4]
+  m15 b4.50  bass D#3 pcs[D#3 A#3 G4]
+  m16 b1.50  bass C#3 pcs[C#3 G#3 D#4]
+  m19 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m19 b3.50  bass C3 pcs[C3 G#3 D#4]
+  m20 b1.50  bass C3 pcs[C3 G3 D#4]
+  m20 b3.50  bass C3 pcs[C3 G3 D#4]
+  m21 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m21 b3.50  bass C3 pcs[C3 G#3 D#4]
+  m22 b1.50  bass A#2 pcs[A#2 G#3 D#4]
+  m22 b3.50  bass A#2 pcs[A#2 G#3 D#4]
+  m23 b1.50  bass A#2 pcs[A#2 G#3 D#4]
+  m23 b3.50  bass A#2 pcs[A#2 G#3 D#4]
+  m24 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m24 b3.50  bass C3 pcs[C3 G#3 D#4]
+  m25 b1.50  bass C3 pcs[C3 G3 D#4]
+  m25 b3.50  bass C3 pcs[C3 G3 D#4]
+  m26 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m26 b3.50  bass C3 pcs[C3 G#3 D#4]
+  m27 b1.50  bass C#3 pcs[C#3 G#3 D#4]
+  m27 b2.50  bass G#3 pcs[G#3 D#4]
+  m28 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m28 b2.50  bass G#3 pcs[G#3 D#4]
+  m28 b4.50  bass G#3 pcs[G#3 D#4]
+  m29 b1.50  bass D#3 pcs[D#3 A#3 C4 G#4]
+  m29 b2.50  bass C4 pcs[C4 G#4]
+  m29 b3.50  bass C4 pcs[C4 G#4]
+  m29 b4.50  bass C4 pcs[C4 G#4]
+  m30 b1.50  bass C#3 pcs[C#3 G#3 G4 D#5]
+  m30 b3.50  bass G4 pcs[G4 D#5]
+  m31 b1.50  bass A#2 pcs[A#2 G#3 C#4 A#4]
+  m31 b2.50  bass C#4 pcs[C#4 A#4]
+  m31 b4.50  bass C#4 pcs[C#4 A#4]
+  m32 b1.50  bass C3 pcs[C3 G3 D#4 C5]
+  m32 b2.50  bass D#4 pcs[D#4 C5]
+  m32 b4.50  bass D#4 pcs[D#4 C5]
+  m33 b1.50  bass D#3 pcs[D#3 C4 G#4]
+  m33 b2.50  bass F3 pcs[F3 C#4 G#4]
+  m33 b3.50  bass D#3 pcs[D#3 C4 G#4]
+  m33 b4.50  bass D#3 pcs[D#3 A#3 G4]
+  m34 b1.50  bass C#3 pcs[C#3 G#3 D#4]
+  m37 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m37 b3.50  bass C3 pcs[C3 G#3 D#4]
+  m38 b1.50  bass C3 pcs[C3 G3 D#4]
+  m38 b3.50  bass C3 pcs[C3 G3 D#4]
+  m39 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m39 b3.50  bass C3 pcs[C3 G#3 D#4]
+  m40 b1.50  bass A#2 pcs[A#2 G#3 D#4]
+  m40 b3.50  bass A#2 pcs[A#2 G#3 D#4]
+  m41 b1.50  bass A#2 pcs[A#2 G#3 D#4]
+  m41 b3.50  bass A#2 pcs[A#2 G#3 D#4]
+  m42 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m42 b3.50  bass C3 pcs[C3 G#3 D#4]
+  m43 b1.50  bass C3 pcs[C3 G3 D#4]
+  m43 b3.50  bass C3 pcs[C3 G3 D#4]
+  m44 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m44 b3.50  bass C3 pcs[C3 G#3 D#4]
+  m45 b1.50  bass C#3 pcs[C#3 G#3 D#4]
+  m45 b2.50  bass G#3 pcs[G#3 D#4]
+  m46 b1.50  bass C3 pcs[C3 G#3 D#4]
+  m46 b2.50  bass G#3 pcs[G#3 D#4]
+  m46 b4.50  bass G#3 pcs[G#3 D#4]
+  m47 b1.50  bass D#3 pcs[D#3 A#3 C4 G#4]
+  m47 b2.50  bass C4 pcs[C4 G#4]
+  m47 b3.50  bass C4 pcs[C4 G#4]
+  m47 b4.50  bass C4 pcs[C4 G#4]
+  m48 b1.50  bass C#3 pcs[C#3 G#3 G4 D#5]
+  m48 b3.50  bass G4 pcs[G4 D#5]
+  m49 b1.50  bass A#2 pcs[A#2 G#3 C#4 A#4]
+  m49 b2.50  bass C#4 pcs[C#4 A#4]
+  m49 b4.50  bass C#4 pcs[C#4 A#4]
+  m50 b1.50  bass C3 pcs[C3 G3 D#4 C5]
+  m50 b2.50  bass D#4 pcs[D#4 C5]
+  m50 b4.50  bass D#4 pcs[D#4 C5]
+  m51 b1.50  bass D#3 pcs[D#3 C4 G#4]
+  m51 b2.50  bass F3 pcs[F3 C#4 G#4]
+  m51 b3.50  bass D#3 pcs[D#3 C4 G#4]
+  m51 b4.50  bass D#3 pcs[D#3 A#3 G4]
+  m52 b1.50  bass C#3 pcs[C#3 G#3 D#4]
+
+=== HARMONY: sustained piano per bar, one row per bar ===
+  m 1: (b1.50)[G#3 C4 D#4]
+  m 2: (b1.50)[G3 C4 D#4]
+  m 3: (b1.50)[G#3 C4 D#4]
+  m 4: (b1.50)[G#3 A#3 D#4]
+  m 5: (b1.50)[G#3 A#3 D#4]
+  m 6: (b1.50)[G#3 C4 D#4]
+  m 7: (b1.50)[G3 C4 D#4]
+  m 8: (b1.50)[G#3 C4 D#4]
+  m 9: (b1.50)[C#3 G#3 D#4]
+  m10: (b1.50)[C3 G#3 D#4]
+  m11: (b1.50)[D#3 A#3 C4 G#4]
+  m12: (b1.50)[C#3 G#3 G4]
+  m13: (b1.50)[A#2 G#3 C#4]
+  m14: (b1.50)[C3 G3 D#4]
+  m15: (b1.50)[D#3 C4 G#4] -> (b2.50)[F3 C#4 G#4] -> (b3.50)[D#3 C4 G#4] -> (b4.50)[D#3 A#3 G4]
+  m16: (b1.50)[C#3 G#3 D#4]
+  m17: 
+  m18: 
+  m19: (b1.50)[C3 G#3 D#4]
+  m20: (b1.50)[C3 G3 D#4]
+  m21: (b1.50)[C3 G#3 D#4]
+  m22: (b1.50)[A#2 G#3 D#4]
+  m23: (b1.50)[A#2 G#3 D#4]
+  m24: (b1.50)[C3 G#3 D#4]
+  m25: (b1.50)[C3 G3 D#4]
+  m26: (b1.50)[C3 G#3 D#4]
+  m27: (b1.50)[C#3 G#3 D#4] -> (b2.50)[G#3 D#4]
+  m28: (b1.50)[C3 G#3 D#4] -> (b2.50)[G#3 D#4]
+  m29: (b1.50)[D#3 A#3 C4 G#4] -> (b2.50)[C4 G#4]
+  m30: (b1.50)[C#3 G#3 G4 D#5] -> (b3.50)[G4 D#5]
+  m31: (b1.50)[A#2 G#3 C#4 A#4] -> (b2.50)[C#4 A#4]
+  m32: (b1.50)[C3 G3 D#4 C5] -> (b2.50)[D#4 C5]
+  m33: (b1.50)[D#3 C4 G#4] -> (b2.50)[F3 C#4 G#4] -> (b3.50)[D#3 C4 G#4] -> (b4.50)[D#3 A#3 G4]
+  m34: (b1.50)[C#3 G#3 D#4]
+  m35: 
+  m36: 
+  m37: (b1.50)[C3 G#3 D#4]
+  m38: (b1.50)[C3 G3 D#4]
+  m39: (b1.50)[C3 G#3 D#4]
+  m40: (b1.50)[A#2 G#3 D#4]
+  m41: (b1.50)[A#2 G#3 D#4]
+  m42: (b1.50)[C3 G#3 D#4]
+  m43: (b1.50)[C3 G3 D#4]
+  m44: (b1.50)[C3 G#3 D#4]
+  m45: (b1.50)[C#3 G#3 D#4] -> (b2.50)[G#3 D#4]
+  m46: (b1.50)[C3 G#3 D#4] -> (b2.50)[G#3 D#4]
+  m47: (b1.50)[D#3 A#3 C4 G#4] -> (b2.50)[C4 G#4]
+  m48: (b1.50)[C#3 G#3 G4 D#5] -> (b3.50)[G4 D#5]
+  m49: (b1.50)[A#2 G#3 C#4 A#4] -> (b2.50)[C#4 A#4]
+  m50: (b1.50)[C3 G3 D#4 C5] -> (b2.50)[D#4 C5]
+  m51: (b1.50)[D#3 C4 G#4] -> (b2.50)[F3 C#4 G#4] -> (b3.50)[D#3 C4 G#4] -> (b4.50)[D#3 A#3 G4]
+  m52: (b1.50)[C#3 G#3 D#4]
+
+=== HARMONY (trk3) per bar, full pitch class inventory + durations ===
+  m 1: ['G#3', 'C4', 'D#4']
+  m 2: ['G3', 'C4', 'D#4']
+  m 3: ['G#3', 'C4', 'D#4']
+  m 4: ['G#3', 'A#3', 'D#4']
+  m 5: ['G#3', 'A#3', 'D#4']
+  m 6: ['G#3', 'C4', 'D#4']
+  m 7: ['G3', 'C4', 'D#4']
+  m 8: ['G#3', 'C4', 'D#4']
+  m 9: ['C#3', 'G#3', 'D#4']
+  m10: ['C3', 'G#3', 'D#4']
+  m11: ['D#3', 'A#3', 'C4', 'G#4']
+  m12: ['C#3', 'G#3', 'G4']
+  m13: ['A#2', 'G#3', 'C#4']
+  m14: ['C3', 'G3', 'D#4']
+  m15: ['D#3', 'F3', 'A#3', 'C4', 'C#4', 'G4', 'G#4']
+  m16: ['C#3', 'G#3', 'D#4']
+  m17: --- (no piano attack)
+  m18: --- (no piano attack)
+  m19: ['C3', 'G#3', 'D#4']
+  m20: ['C3', 'G3', 'D#4']
+  m21: ['C3', 'G#3', 'D#4']
+  m22: ['A#2', 'G#3', 'D#4']
+  m23: ['A#2', 'G#3', 'D#4']
+  m24: ['C3', 'G#3', 'D#4']
+  m25: ['C3', 'G3', 'D#4']
+  m26: ['C3', 'G#3', 'D#4']
+  m27: ['C#3', 'G#3', 'D#4']
+  m28: ['C3', 'G#3', 'D#4']
+  m29: ['D#3', 'A#3', 'C4', 'G#4']
+  m30: ['C#3', 'G#3', 'G4', 'D#5']
+  m31: ['A#2', 'G#3', 'C#4', 'A#4']
+  m32: ['C3', 'G3', 'D#4', 'C5']
+  m33: ['D#3', 'F3', 'A#3', 'C4', 'C#4', 'G4', 'G#4']
+  m34: ['C#3', 'G#3', 'D#4']
+  m35: --- (no piano attack)
+  m36: --- (no piano attack)
+  m37: ['C3', 'G#3', 'D#4']
+  m38: ['C3', 'G3', 'D#4']
+  m39: ['C3', 'G#3', 'D#4']
+  m40: ['A#2', 'G#3', 'D#4']
+  m41: ['A#2', 'G#3', 'D#4']
+  m42: ['C3', 'G#3', 'D#4']
+  m43: ['C3', 'G3', 'D#4']
+  m44: ['C3', 'G#3', 'D#4']
+  m45: ['C#3', 'G#3', 'D#4']
+  m46: ['C3', 'G#3', 'D#4']
+  m47: ['D#3', 'A#3', 'C4', 'G#4']
+  m48: ['C#3', 'G#3', 'G4', 'D#5']
+  m49: ['A#2', 'G#3', 'C#4', 'A#4']
+  m50: ['C3', 'G3', 'D#4', 'C5']
+  m51: ['D#3', 'F3', 'A#3', 'C4', 'C#4', 'G4', 'G#4']
+  m52: ['C#3', 'G#3', 'D#4']
+
+=== HARMONY PARTS ===
+trk1 (upper harmony) onsets:
+  m 4 b1.50  D#4 dur960
+  m 4 b2.50  D#4 dur480
+  m 4 b3.00  D#4 dur480
+  m 4 b3.50  D#4 dur960
+  m 7 b3.50  D#4 dur960
+  m 7 b4.50  D#4 dur960
+  m 8 b1.50  D#4 dur2880
+  m 9 b1.50   C5 dur960
+  m 9 b2.50   G4 dur960
+  m 9 b3.50   G4 dur960
+  m 9 b4.50   G4 dur480
+  m10 b1.00   G4 dur480
+  m10 b1.50  D#4 dur1920
+  m10 b3.50   C4 dur1920
+  m21 b1.00  G#5 dur480
+  m21 b1.50  G#5 dur960
+  m21 b2.50  G#5 dur480
+  m21 b3.00  G#5 dur480
+  m21 b3.50  A#5 dur960
+  m21 b4.50  A#5 dur480
+  m22 b1.00  G#5 dur480
+  m22 b1.50   C6 dur960
+  m22 b2.50   C6 dur480
+  m22 b3.00  A#5 dur480
+  m22 b3.50   C6 dur960
+trk2 (lower harmony) onsets:
+  m11 b1.50  D#4 dur960
+  m11 b2.50  A#3 dur480
+  m11 b3.00  A#3 dur480
+  m11 b3.50  A#3 dur960
+  m11 b4.50  G#3 dur480
+  m12 b1.00  A#3 dur480
+  m12 b1.50   C4 dur1920
+  m22 b1.50  D#5 dur960
+  m22 b2.50  D#5 dur480
+  m22 b3.00  D#5 dur480
+  m22 b3.50  D#5 dur960

@@ -80,6 +80,13 @@ These define the "shape" of the action: is it starting, finishing, continuing, o
     - **[[nåhè- (particle)|nåhè-]] (Imperative Switch):** "Now do!", "Switch to!" (e.g., `nåhèhaśù` "Run instead!") .
     - **[[panå- (particle)|panå-]] (Declarative Switch):** "Will now", "Going to (instead)" .
 
+### **4. Politeness & Deference (Verbal Frame)**
+
+These attach to the verb complex to express speaker politeness and deference ([[66_Verbal Politeness & Coda Variation]]).
+
+- **[[Z_-mnida (particle)|-mnida]] (Polite Suffix):** Attaches to `-m`-closed verb stems (`-ùmnida` on `-ů` verbs; `-Vmnida` on other verb classes).
+- **[[sáŕùl- (particle)|sáŕùl-]] (Supreme Deferential Prefix):** Attaches in the outermost prefix slot and circumfixes with `-mnida` (`sáŕùl[verb]ùmnida`) for the highest level of politeness.
+
 ---
 
 ## **II. Low Binding Particles (Pragmatic/Syntactic)**

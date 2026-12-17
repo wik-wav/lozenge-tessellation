@@ -33,3 +33,10 @@ IPA: /ça/
 ### Alternative Forms
 
 x
+
+### Usage Note
+
+Not to be confused with plural form of [[hjo (noun)]] - Star
+
+contextual: "hja" can mean either "stars" or "they" (things)
+

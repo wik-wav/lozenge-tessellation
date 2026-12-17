@@ -66,6 +66,11 @@ Navigation:
 - **[[nă (particle)]]** - stop! / cease! (interruption command)
 - **[[sů (particle)]]** - continue! / keep going! (continuation command)
 
+### Politeness & Deference Markers (Verbal)
+
+- **[[Z_-mnida (particle)|-mnida]]** - polite verbal suffix (`-ùmnida` / `-Vmnida`)
+- **[[sáŕùl- (particle)|sáŕùl-]]** - highest politeness verbal prefix (`sáŕùl[verb]ùmnida`)
+
 ### Potential Mood Particles (Sentence Final)
 
 - **[[ken (particle)]]** - can / able to

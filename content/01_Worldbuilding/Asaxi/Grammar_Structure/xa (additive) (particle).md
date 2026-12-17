@@ -25,10 +25,12 @@ tags:
 
 ### Usage Notes
 
+
 - **Position:** **Post-positioned** to the constituent it marks (unlike NPCP case particles, which precede): `[Noun/Pronoun] + xa`.
 - **Additive:** ko xa xogă. ("She also arrived.")
 - **Standalone reply:** wo xa. ("Me too.")
 - **Scalar ("even"):** hjá xa cő. ("Even a child understands.")
+- **Homophones**: [[xa (pronoun) (particle)]] -  they (male group)
 
 ### Disambiguation (Homophones)
 

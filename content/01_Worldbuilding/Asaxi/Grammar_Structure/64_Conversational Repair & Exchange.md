@@ -47,7 +47,7 @@ The vocative particle stands alone as a hail:
 
 Softened with an apology when interrupting: ăjo — kozètètá ma — daoŕo ksi? ("Excuse me, sorry — where is the market?")
 
-**There are no honorific titles in Asaxi.** Strangers are hailed with bare **ăjo**, acquaintances by bare name. Status is never encoded in address.
+**There are no honorific titles in Asaxi.** Strangers are hailed with bare **ăjo**, acquaintances by bare name. Social status is never encoded in nominal address; speaker politeness and deference are instead marked on verb endings via `-ùmnida` (`-Vmnida`) and `sáŕùl[verb]ùmnida` ([[66_Verbal Politeness & Coda Variation]]).
 
 ## 4. Hedged Answers
 

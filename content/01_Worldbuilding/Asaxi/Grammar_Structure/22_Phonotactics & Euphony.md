@@ -116,17 +116,22 @@ When the diphthongs appear at the end of a phrase or word (common in imperatives
 
 ## Phonotactic Constraints
 
-### A. Forbidden Codas
+### A. Forbidden Codas & The Verbal Coda Set
 
 - **Plosives (`p, t, k, b, d, g`):** Generally forbidden at the end of a word.
     - _Restriction:_ This prohibition extends to clusters involving Syllabic Nasals (e.g., `kammb` is forbidden).
 - **Complex Clusters:** Clusters like `lv` or `lm` cannot end a word (e.g., `ilv` is invalid; `ilva` is valid).
+- **Legal Verbal Coda Consonants (`ŕ, n, l, m`):** In verb endings and verbal coda allomorphy ([[66_Verbal Politeness & Coda Variation]]), **only** the four single sonorants **`ŕ` (/ɾ/), `n` (/n/), `l` (/l/), and `m` (/m/)** are legal coda consonants. Plosives, fricatives, affricates, `r` (/ɹ/), `ŋ`, and `'` may not close an inflected verb ending.
+- **Heterosyllabic Inflectional Boundaries (`VC.CV`):** Word-final complex clusters remain forbidden, whereas heterosyllabic `C₁.C₂` sequences across verbal inflectional boundaries are permitted:
+    - **`-m.ni-` (`/m.ɲi/`):** In the polite suffix `[[Z_-mnida (particle)|-mnida]]`, verbal coda `-m` closes the preceding syllable before onset `ni-` without place assimilation (`shěsonùm.nida`).
+    - **`-l.C-` (`/l.C/`):** Prefix-final `-l` in `[[sáŕùl- (particle)|sáŕùl-]]` cleanly closes `ŕùl` before any consonant-initial verb stem (`sáŕùl.shěsonùmnida`, geminating to `/lː/` before `l-` stems), and resyllabifies as an onset before vowel-initial stems (`sá.ŕù.lů.mni.da`, `sá.ŕù.li.jom.ni.da`).
 
 ### B. Liquid Constraints (`r` / `l`)
 
-- **The `l` Rule:** The liquid `l` must be adjacent to **Pure Vowels** (`a, i, u, e, o`) only.
-    - _Invalid:_ `ýl` (i.e. `l` **after** an impure vowel). An onset `l` **before** an impure vowel is permitted — see the Constraint below (`lýshko` OK).
-    - _Constraint:_ `l` may appear at the onset of a syllable with impure vowels, but may not _follow_ them (e.g., `lýshko` OK; `lýlo` NO).
+- **The `l` Rule:** The liquid `l` must be adjacent to **Pure Vowels** (`a, á, e, è, i, o, ù` — excluding `ý` and falling diphthongs) only.
+    - _Permitted codas:_ Post-vocalic `l` is licensed after any non-`ý` pure vowel, including `-ùl` (`shěsonùl`, `[[sáŕùl- (particle)|sáŕùl-]]`), `-ál` (`vivál`, `jál`), and `-èl` (`cèl`) alongside `-al, -el, -il, -ol`.
+    - _Invalid:_ `ýl` (i.e. `l` **after** `ý`) and `*ůl, *ăl, *ål, *ël, *ỏl, *ől` (i.e. `l` **after** a falling diphthong; verbs with those endings monophthongize before `-l`). An onset `l` **before** an impure vowel is permitted — see the Constraint below (`lýshko` OK).
+    - _Constraint:_ `l` may appear at the onset of a syllable with impure vowels, but may not _follow_ `ý` or a falling diphthong (e.g., `lýshko` OK; `lýlo` NO).
 - **The `r` Rule:**
     - **Rarity:** `r` is exceedingly rare.
     - **Permitted Clusters:** Only allowed after `ch`, `jh`, `k`, `f`, `p`. (Forbidden: `tr`, `dr`, `sr`, `gr`).
@@ -134,6 +139,20 @@ When the diphthongs appear at the end of a phrase or word (common in imperatives
         - _Sole Exception:_ **fri** (Valid).
     - **Glide Restriction:** `r` never appears with glides (`w, j`).
     - **Onset after a syllabic nasal (by design):** `r` (/ɹ/) is licensed as a plain syllable **onset** immediately after a syllabic-nasal nucleus (`mm`, `nn`) — as in *mmrå-* ("meow", mimetic; see [[mmråshá (noun)|mmråshá]]). The nasal is its own syllable, so this is an onset, not a forbidden cluster.
+
+### C. Pre-Coda Diphthong Monophthongization & Root-Final Resolution (Verbs)
+
+Asaxi prohibits superheavy falling-diphthong + coda (`*VV̯C`) rhymes in verb endings. When a verb ending in a falling diphthong takes one of the legal verbal codas `{ŕ, n, l, m}` (including `[[Z_-mnida (particle)|-mnida]]`), the diphthong loses its off-glide to its pure-vowel nucleus ([[66_Verbal Politeness & Coda Variation]]):
+
+- **`ů` (`/uu̯/`) → `ù` (`/ɯ/`):** `shěsonů` → `shěsonùŕ, -ùn, -ùl, -ùm, -ùmnida`
+- **`ă` (`/aɪ/`) → `a` (`/a/`):** `xogă` → `xogaŕ, -n, -l, -m, -mnida`
+- **`å` (`/au̯/`) → `á` (`/ɑ/`):** `jå` → `jáŕ, -n, -l, -m, -mnida`
+- **`ë` (`/eɪ/`) → `e` (`/e/`):** `dåmë` → `dåmeŕ, -n, -l, -m, -mnida`
+- **`ỏ` (`/ou̯/`), `ő` (`/oɪ/`) → `o` (`/o/`):** `xowỏ` → `xowoŕ...`; `cő` → `coŕ...`
+
+Under the same verbal coda constraint:
+- **Glottal-final roots (`-'`):** The glottal stop elides before `{ŕ, n, l, m}` (`tomo'` → `tomoŕ, -n, -l, -m, -mnida`).
+- **Syllabic-nasal roots (`-mm, -nn, -nŋ`):** Because a syllabic nasal occupies a vowel nucleus, it resolves to a single nasal onset plus epenthetic **`-ù-`** (`/ɯ/`) before `{ŕ, n, l, m}` (`memm` → `memùŕ, -ùn, -ùl, -ùm, -ùmnida`).
 
 ## Special Phenomena
 

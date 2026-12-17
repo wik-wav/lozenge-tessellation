@@ -171,6 +171,8 @@ _These roots function as prefixes on nouns to define location, or as roots for S
 | **AUG**     | Augmentative (`dă-`)         |
 | **CMPR**    | Comparative (`na-` / `pù-`)  |
 | **SUP**     | Superlative (`nă-` / `nýj-`) |
+| **POL**     | Polite verbal suffix (`-mnida` / `-ùmnida`) |
+| **HON.SUP** | Supreme deferential verbal prefix (`sáŕùl-`) |
 
 
 ## 4. Examples

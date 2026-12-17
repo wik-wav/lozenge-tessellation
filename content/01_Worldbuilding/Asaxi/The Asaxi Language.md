@@ -117,6 +117,7 @@ Asaxi possesses a small closed class of **Root Verbs** (primitive actions like _
     - _Semblance (`-w-`):_ To act like X.
     - _Interaction (`-x-`):_ To apply X to an object.
     - _Sensory (`-j-`, `-s-`, etc.):_ To look/sound/smell/feel-to-the-touch like X.
+- **Coda Allomorphy:** `-ů` endings may shift to `-ùŕ`, `-ùn`, `-ùl`, or `-ùm` (legal verbal codas `{ŕ, n, l, m}`).
 
 ## 6. The Split Copula (Identity vs. Performance)
 
@@ -131,6 +132,7 @@ Grammar particles often have **Objective** and **Subjective** variants. The spea
 
 - **Objective:** `to` (Subject), `zè-` (Past), `xiŕa` (Fact).
 - **Subjective:** `ă` (Felt Subject), `sỏ-` (Memoric Past), `toůchů` (Impression).
+- **Politeness:** Marked on the verb complex via `-ùmnida` (`-Vmnida`) for polite register and `sáŕùl[verb]ùmnida` (`sáŕùl[verb]Vmnida`) for highest politeness.
 
 ## 8. Economy (Pro-Drop & Zero Copula)
 

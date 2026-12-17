@@ -77,5 +77,5 @@ The subjectivity system supplies "how are you": the question targets *felt* stat
 ## 8. Register Summary
 
 - **Casual:** Nőjo! / Natăka! / Fůjå ma / replies with **vi**, **jỏ**.
-- **Formal:** Xi gavină! / Måmå natăka! / Ă wo fůjå ma / requests softened with **kă** ([[36_Polite Requests]]).
+- **Formal / Polite:** Xi gavină! / Måmå natăka! / Ă wo fůjå ma / requests softened with **kă** ([[36_Polite Requests]]) / verbal politeness **`-ùmnida` (`-Vmnida`)** and highest-politeness **`sáŕùl[verb]ùmnida`** ([[66_Verbal Politeness & Coda Variation]]).
 - **Solemn/poetic:** vocative **[[ăjo (particle)|ăjo]]** + full unreduced forms ([[22_Phonotactics & Euphony]], poetic exception).

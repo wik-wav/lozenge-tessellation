@@ -5,6 +5,13 @@ words to add for the conlang sentence list:
 
 ## Concepts for words: Formalize these words
 
+#### life and death: life as a non-binary gradient
+
+to depart -> to get born
+to return -> to die
+
+logic: from the moment we are born we get put on a spectrum of life and death where on one end we are most alive and on the opposite most dead. Returning (implied other world).
+
 #### swëbivimă: the Asaxi writing system; "letters" as in, characters for writing words
 
 etymology:

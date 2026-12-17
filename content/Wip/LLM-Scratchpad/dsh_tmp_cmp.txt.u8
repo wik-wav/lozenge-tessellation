@@ -1,0 +1,266 @@
+ABC pitches (G major as written), 76 notes:
+  D3 D3 G3 F3 G3 A3 A3 B3 A3 F3 D3 B3 B3 B3 A#3 B3 D4 C4 A3 G3 B3 A3 D3 D3 G3 F3 G3 A3 A3 B3 A3 F3 D3 B3 B3 B3 C4 E3 A3 G3 F3 G3 D4 A3 A3 A3 B3 G3 D3 D4 A3 A3 A3 G3 A3 B3 D3 D3 G3 F3 G3 A3 A3 B3 A3 F3 D3 B3 B3 B3 C4 E3 A3 G3 F3 G3
+
+ABC transposed down m3 (into Eb major):
+  B2 B2 E3 D3 E3 F#3 F#3 G#3 F#3 D3 B2 G#3 G#3 G#3 G3 G#3 B3 A3 F#3 E3 G#3 F#3 B2 B2 E3 D3 E3 F#3 F#3 G#3 F#3 D3 B2 G#3 G#3 G#3 A3 C#3 F#3 E3 D3 E3 B3 F#3 F#3 F#3 G#3 E3 B2 B3 F#3 F#3 F#3 E3 F#3 G#3 B2 B2 E3 D3 E3 F#3 F#3 G#3 F#3 D3 B2 G#3 G#3 G#3 A3 C#3 F#3 E3 D3 E3
+
+MIDI lead vocal (trk0), 232 notes:
+  D#4 D#4 G#4 G4 G#4 A#4 A#4 C5 A#4 G4 D#4 D#4 C5 C5 B4 C5 D#5 C#5 A#4 G#4 G#4 C5 A#4 D#4 D#4 G#4 G4 G#4 A#4 A#4 C5 A#4 G4 D#4 C5 C5 C#5 F4 A#4 G#4 G4 G#4 D#5 A#4 A#4 A#4 C5 G#4 D#4 D#5 A#4 A#4 A#4 G#4 A#4 C5 D#4 D#4 G#4 G4 G#4 A#4 A#4 C5 A#4 G4 D#4 C5 C5 C5 C#5 F4 A#4 G#4 G4 G#4 D#4 D#4 G#4 G4 G#4 A#4 A#4 C5 A#4 G4 D#4 D#4 C5 C5 B4 C5 D#5 C#5 A#4 G#4 G#4 C5 A#4 D#4 D#4 G#4 G4 G#4 A#4 A#4 C5 A#4 G4 D#4 C5 C5 C5 C#5 F4 A#4 G#4 G4 G#4 D#5 A#4 A#4 A#4 C5 G#4 D#4 D#5 A#4 A#4 A#4 G#4 A#4 C5 D#4 D#4 G#4 G4 G#4 A#4 A#4 C5 A#4 G4 D#4 C5 C5 C5 C#5 F4 A#4 G#4 G4 G#4 D#4 D#4 G#4 G4 G#4 A#4 A#4 A#4 C5 A#4 G4 D#4 D#4 C5 C5 B4 C5 D#5 C#5 A#4 G#4 G#4 G#4 C5 A#4 D#4 D#4 G#4 G4 G#4 A#4 A#4 C5 A#4 G4 D#4 C5 C5 C5 C#5 F4 A#4 G#4 G4 G#4 D#5 A#4 A#4 A#4 C5 G#4 D#4 D#5 A#4 A#4 A#4 G#4 A#4 C5 D#4 D#4 G#4 G4 G#4 A#4 A#4 C5 A#4 G4 D#4 C5 C5 C5 C#5 F4 A#4 G#4 G4 G#4
+
+len ABC=76  len MIDI=232
+LCS length (ABC-3 vs MIDI): 0
+matched positions: []
+
+ABC interval sequence:
+  [0, 5, -2, 2, 2, 0, 2, -2, -4, -3, 9, 0, 0, -1, 1, 3, -2, -3, -2, 4, -2, -7, 0, 5, -2, 2, 2, 0, 2, -2, -4, -3, 9, 0, 0, 1, -8, 5, -2, -2, 2, 7, -5, 0, 0, 2, -4, -5, 12, -5, 0, 0, -2, 2, 2, -9, 0, 5, -2, 2, 2, 0, 2, -2, -4, -3, 9, 0, 0, 1, -8, 5, -2, -2, 2]
+MIDI interval sequence (first 231):
+  [0, 5, -1, 1, 2, 0, 2, -2, -3, -4, 0, 9, 0, -1, 1, 3, -2, -3, -2, 0, 4, -2, -7, 0, 5, -1, 1, 2, 0, 2, -2, -3, -4, 9, 0, 1, -8, 5, -2, -1, 1, 7, -5, 0, 0, 2, -4, -5, 12, -5, 0, 0, -2, 2, 2, -9, 0, 5, -1, 1, 2, 0, 2, -2, -3, -4, 9, 0, 0, 1, -8, 5, -2, -1, 1, -5, 0, 5, -1, 1, 2, 0, 2, -2, -3, -4, 0, 9, 0, -1, 1, 3, -2, -3, -2, 0, 4, -2, -7, 0, 5, -1, 1, 2, 0, 2, -2, -3, -4, 9, 0, 0, 1, -8, 5, -2, -1, 1, 7, -5, 0, 0, 2, -4, -5, 12, -5, 0, 0, -2, 2, 2, -9, 0, 5, -1, 1, 2, 0, 2, -2, -3, -4, 9, 0, 0, 1, -8, 5, -2, -1, 1, -5, 0, 5, -1, 1, 2, 0, 0, 2, -2, -3, -4, 0, 9, 0, -1, 1, 3, -2, -3, -2, 0, 0, 4, -2, -7, 0, 5, -1, 1, 2, 0, 2, -2, -3, -4, 9, 0, 0, 1, -8, 5, -2, -1, 1, 7, -5, 0, 0, 2, -4, -5, 12, -5, 0, 0, -2, 2, 2, -9, 0, 5, -1, 1, 2, 0, 2, -2, -3, -4, 9, 0, 0, 1, -8, 5, -2, -1, 1]
+
+=== MIDI melody onsets as (bar, beat) with pitch, bars 1-52, offset 7200 ===
+  m 1 b1.00   D#4 dur  480
+  m 1 b1.50   D#4 dur  480
+  m 1 b2.00   G#4 dur  480
+  m 1 b2.50    G4 dur  480
+  m 1 b3.00   G#4 dur  480
+  m 1 b3.50   A#4 dur  960
+  m 2 b1.00   A#4 dur  480
+  m 2 b1.50    C5 dur  480
+  m 2 b2.00   A#4 dur  480
+  m 2 b2.50    G4 dur  480
+  m 2 b3.00   D#4 dur  480
+  m 2 b3.50   D#4 dur  960
+  m 3 b1.00    C5 dur  480
+  m 3 b1.50    C5 dur  960
+  m 3 b2.50    B4 dur  480
+  m 3 b3.00    C5 dur  480
+  m 3 b3.50   D#5 dur  960
+  m 3 b4.50   C#5 dur  480
+  m 4 b1.00   A#4 dur  480
+  m 4 b1.50   G#4 dur  960
+  m 4 b2.50   G#4 dur  480
+  m 4 b3.00    C5 dur  480
+  m 4 b3.50   A#4 dur  960
+  m 5 b1.00   D#4 dur  480
+  m 5 b1.50   D#4 dur  480
+  m 5 b2.00   G#4 dur  480
+  m 5 b2.50    G4 dur  480
+  m 5 b3.00   G#4 dur  480
+  m 5 b3.50   A#4 dur 1020
+  m 6 b1.00   A#4 dur  480
+  m 6 b1.50    C5 dur  480
+  m 6 b2.00   A#4 dur  480
+  m 6 b2.50    G4 dur  480
+  m 6 b3.00   D#4 dur  480
+  m 6 b3.50    C5 dur 1440
+  m 7 b1.50    C5 dur  480
+  m 7 b2.00   C#5 dur  480
+  m 7 b2.50    F4 dur  480
+  m 7 b3.00   A#4 dur  480
+  m 7 b3.50   G#4 dur  960
+  m 7 b4.50    G4 dur  960
+  m 8 b1.50   G#4 dur 2880
+  m 9 b1.50   D#5 dur  960
+  m 9 b2.50   A#4 dur  960
+  m 9 b3.50   A#4 dur  960
+  m 9 b4.50   A#4 dur  480
+  m10 b1.00    C5 dur  480
+  m10 b1.50   G#4 dur 1920
+  m10 b3.50   D#4 dur  960
+  m11 b1.50   D#5 dur  960
+  m11 b2.50   A#4 dur  480
+  m11 b3.00   A#4 dur  480
+  m11 b3.50   A#4 dur  960
+  m11 b4.50   G#4 dur  480
+  m12 b1.00   A#4 dur  480
+  m12 b1.50    C5 dur 1920
+  m13 b1.00   D#4 dur  480
+  m13 b1.50   D#4 dur  480
+  m13 b2.00   G#4 dur  480
+  m13 b2.50    G4 dur  480
+  m13 b3.00   G#4 dur  480
+  m13 b3.50   A#4 dur 1020
+  m14 b1.00   A#4 dur  480
+  m14 b1.50    C5 dur  480
+  m14 b2.00   A#4 dur  480
+  m14 b2.50    G4 dur  480
+  m14 b3.00   D#4 dur  480
+  m14 b3.50    C5 dur 1020
+  m15 b1.00    C5 dur  480
+  m15 b1.50    C5 dur  480
+  m15 b2.00   C#5 dur  480
+  m15 b2.50    F4 dur  480
+  m15 b3.00   A#4 dur  480
+  m15 b3.50   G#4 dur  960
+  m15 b4.50    G4 dur  960
+  m16 b1.50   G#4 dur 2880
+  m19 b1.00   D#4 dur  480
+  m19 b1.50   D#4 dur  480
+  m19 b2.00   G#4 dur  480
+  m19 b2.50    G4 dur  480
+  m19 b3.00   G#4 dur  480
+  m19 b3.50   A#4 dur  960
+  m20 b1.00   A#4 dur  480
+  m20 b1.50    C5 dur  480
+  m20 b2.00   A#4 dur  480
+  m20 b2.50    G4 dur  480
+  m20 b3.00   D#4 dur  480
+  m20 b3.50   D#4 dur  960
+  m21 b1.00    C5 dur  480
+  m21 b1.50    C5 dur  960
+  m21 b2.50    B4 dur  480
+  m21 b3.00    C5 dur  480
+  m21 b3.50   D#5 dur  960
+  m21 b4.50   C#5 dur  480
+  m22 b1.00   A#4 dur  480
+  m22 b1.50   G#4 dur  960
+  m22 b2.50   G#4 dur  480
+  m22 b3.00    C5 dur  480
+  m22 b3.50   A#4 dur  960
+  m23 b1.00   D#4 dur  480
+  m23 b1.50   D#4 dur  480
+  m23 b2.00   G#4 dur  480
+  m23 b2.50    G4 dur  480
+  m23 b3.00   G#4 dur  480
+  m23 b3.50   A#4 dur 1020
+  m24 b1.00   A#4 dur  480
+  m24 b1.50    C5 dur  480
+  m24 b2.00   A#4 dur  480
+  m24 b2.50    G4 dur  480
+  m24 b3.00   D#4 dur  480
+  m24 b3.50    C5 dur 1020
+  m25 b1.00    C5 dur  480
+  m25 b1.50    C5 dur  480
+  m25 b2.00   C#5 dur  480
+  m25 b2.50    F4 dur  480
+  m25 b3.00   A#4 dur  480
+  m25 b3.50   G#4 dur  960
+  m25 b4.50    G4 dur  960
+  m26 b1.50   G#4 dur 2880
+  m27 b1.50   D#5 dur  960
+  m27 b2.50   A#4 dur  960
+  m27 b3.50   A#4 dur  960
+  m27 b4.50   A#4 dur  480
+  m28 b1.00    C5 dur  480
+  m28 b1.50   G#4 dur 1920
+  m28 b3.50   D#4 dur  960
+  m29 b1.50   D#5 dur  960
+  m29 b2.50   A#4 dur  480
+  m29 b3.00   A#4 dur  480
+  m29 b3.50   A#4 dur  960
+  m29 b4.50   G#4 dur  480
+  m30 b1.00   A#4 dur  480
+  m30 b1.50    C5 dur 1920
+  m31 b1.00   D#4 dur  480
+  m31 b1.50   D#4 dur  480
+  m31 b2.00   G#4 dur  480
+  m31 b2.50    G4 dur  480
+  m31 b3.00   G#4 dur  480
+  m31 b3.50   A#4 dur 1020
+  m32 b1.00   A#4 dur  480
+  m32 b1.50    C5 dur  480
+  m32 b2.00   A#4 dur  480
+  m32 b2.50    G4 dur  480
+  m32 b3.00   D#4 dur  480
+  m32 b3.50    C5 dur 1020
+  m33 b1.00    C5 dur  480
+  m33 b1.50    C5 dur  480
+  m33 b2.00   C#5 dur  480
+  m33 b2.50    F4 dur  480
+  m33 b3.00   A#4 dur  480
+  m33 b3.50   G#4 dur  960
+  m33 b4.50    G4 dur  960
+  m34 b1.50   G#4 dur 2880
+  m37 b1.00   D#4 dur  480
+  m37 b1.50   D#4 dur  480
+  m37 b2.00   G#4 dur  480
+  m37 b2.50    G4 dur  480
+  m37 b3.00   G#4 dur  480
+  m37 b3.50   A#4 dur  960
+  m37 b4.50   A#4 dur  240
+  m38 b1.00   A#4 dur  480
+  m38 b1.50    C5 dur  480
+  m38 b2.00   A#4 dur  480
+  m38 b2.50    G4 dur  480
+  m38 b3.00   D#4 dur  480
+  m38 b3.50   D#4 dur  960
+  m39 b1.00    C5 dur  480
+  m39 b1.50    C5 dur  960
+  m39 b2.50    B4 dur  480
+  m39 b3.00    C5 dur  480
+  m39 b3.50   D#5 dur  960
+  m39 b4.50   C#5 dur  480
+  m40 b1.00   A#4 dur  480
+  m40 b1.50   G#4 dur  480
+  m40 b2.00   G#4 dur  480
+  m40 b2.50   G#4 dur  480
+  m40 b3.00    C5 dur  480
+  m40 b3.50   A#4 dur  960
+  m41 b1.00   D#4 dur  480
+  m41 b1.50   D#4 dur  480
+  m41 b2.00   G#4 dur  480
+  m41 b2.50    G4 dur  480
+  m41 b3.00   G#4 dur  480
+  m41 b3.50   A#4 dur 1020
+  m42 b1.00   A#4 dur  480
+  m42 b1.50    C5 dur  480
+  m42 b2.00   A#4 dur  480
+  m42 b2.50    G4 dur  480
+  m42 b3.00   D#4 dur  480
+  m42 b3.50    C5 dur 1020
+  m43 b1.00    C5 dur  480
+  m43 b1.50    C5 dur  480
+  m43 b2.00   C#5 dur  480
+  m43 b2.50    F4 dur  480
+  m43 b3.00   A#4 dur  480
+  m43 b3.50   G#4 dur  960
+  m43 b4.50    G4 dur  960
+  m44 b1.50   G#4 dur 2880
+  m45 b1.50   D#5 dur  960
+  m45 b2.50   A#4 dur  960
+  m45 b3.50   A#4 dur  960
+  m45 b4.50   A#4 dur  480
+  m46 b1.00    C5 dur  480
+  m46 b1.50   G#4 dur 1920
+  m46 b3.50   D#4 dur  960
+  m47 b1.50   D#5 dur  960
+  m47 b2.50   A#4 dur  480
+  m47 b3.00   A#4 dur  480
+  m47 b3.50   A#4 dur  960
+  m47 b4.50   G#4 dur  480
+  m48 b1.00   A#4 dur  480
+  m48 b1.50    C5 dur 1920
+  m49 b1.00   D#4 dur  480
+  m49 b1.50   D#4 dur  480
+  m49 b2.00   G#4 dur  480
+  m49 b2.50    G4 dur  480
+  m49 b3.00   G#4 dur  480
+  m49 b3.50   A#4 dur 1020
+  m50 b1.00   A#4 dur  480
+  m50 b1.50    C5 dur  480
+  m50 b2.00   A#4 dur  480
+  m50 b2.50    G4 dur  480
+  m50 b3.00   D#4 dur  480
+  m50 b3.50    C5 dur 1020
+  m51 b1.00    C5 dur  480
+  m51 b1.50    C5 dur  480
+  m51 b2.00   C#5 dur  480
+  m51 b2.50    F4 dur  480
+  m51 b3.00   A#4 dur  480
+  m51 b3.50   G#4 dur  960
+  m51 b4.50    G4 dur  960
+  m52 b1.50   G#4 dur 2880
+
+=== phrase-start detection: bars containing a long note (>=1440) ===
+  m 6 C5 dur1440
+  m 8 G#4 dur2880
+  m10 G#4 dur1920
+  m12 C5 dur1920
+  m16 G#4 dur2880
+  m26 G#4 dur2880
+  m28 G#4 dur1920
+  m30 C5 dur1920
+  m34 G#4 dur2880
+  m44 G#4 dur2880
+  m46 G#4 dur1920
+  m48 C5 dur1920
+  m52 G#4 dur2880

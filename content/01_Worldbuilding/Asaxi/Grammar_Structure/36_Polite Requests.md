@@ -93,3 +93,14 @@ Asaxi distinguishes between **Orders** (Imperatives marked by `hè`) and **Reque
 > kamm pănůnáxăkă. `building` `exit-PLEASE.NOT` "Please do not exit the building." (Instruction/Request, not a safety ban).
 
 > ijonáxăkă. `see-PLEASE.NOT` _"Please do not look (at me)"_
+
+---
+
+### 5. Solicitative Requests (`kă`) vs. Verbal Politeness (`-mnida` / `sáŕùl-`)
+
+**`kă` / `xăkă`** marks the **solicitative mood** ("please do X" — softening a directive), whereas **[[Z_-mnida (particle)|-mnida]]** (`-ùmnida` / `-Vmnida`) and **[[sáŕùl- (particle)|sáŕùl-]]** (`sáŕùl[verb]ùmnida`) mark **interpersonal politeness** on declarative, interrogative, or solicitative predicates ([[66_Verbal Politeness & Coda Variation]]). Prefixal `kă-` combines directly with the polite verb endings:
+
+- `shěsonůkă.` — "Please read." (Solicitative request)
+- `shěsonùmnida.` — "(I/one) reads." (Polite statement)
+- `kăshěsonùmnida.` — "Please read." (Polite request)
+- `sáŕùlkăshěsonùmnida.` — "Would you most respectfully read." (Highest politeness request)

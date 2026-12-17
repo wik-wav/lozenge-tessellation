@@ -33,3 +33,8 @@ IPA: /ɦa/
 ### Alternative Forms
 
 x
+
+### Usage Note
+
+Homophones: [[xa (additive) (particle)]] - also, too, even
+

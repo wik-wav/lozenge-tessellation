@@ -92,6 +92,8 @@ It connects the Subject to an **Adjective** or **State**.
 - _Rule:_ `zè` + `b` + `ů` → **zèbů**.
 - _Meaning:_ "Was being / Used to be / Acted as."
 
+**Coda Variation & Politeness:** Like any `-ů` verb, standalone `ů` (and tensed `zèbů`, `pabů`) may take the legal verbal codas (`ùŕ, ùn, ùl, ùm`), polite **`ùmnida`** (`zèbùmnida`), or supreme polite **`sáŕùlùmnida`** (`sáŕùlzèbùmnida`). See [[66_Verbal Politeness & Coda Variation]].
+
 ---
 
 ### 3. Imperatives

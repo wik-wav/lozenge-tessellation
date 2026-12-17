@@ -5,7 +5,7 @@ Word (Asaxi): izo săsă
 pitch_accent: L.L | L.L
 pitch_accent_class: phrase
 trnsltion. En: if nothing else, if all else fails, at the very least
-trnsltion. Pl: Przynajmniej
+trnsltion. Pl: Jeżeli wszystko inne zawiedzie, to przynajmniej
 tags:
   - Asaxi
   - language
